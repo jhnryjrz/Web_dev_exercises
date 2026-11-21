@@ -1,0 +1,22 @@
+.card {
+    height: 100%;
+}
+
+.card-body {
+    flex: 0 0 auto;
+}
+
+.menu-item {
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+}
+
+.details {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.add-to-cart-button {
+    width: 100%;
+}

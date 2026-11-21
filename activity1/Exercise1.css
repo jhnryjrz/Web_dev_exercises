@@ -1,0 +1,50 @@
+body {
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+}
+#container {
+    border-radius: 5px;
+    margin:auto;
+    margin-left: 20%;
+    margin-right: 20%;
+    margin-top: 75px;
+    padding: 20px;
+    background-color: #faf2e0;
+}
+#text-center {
+    text-align: center;
+}
+#bio-content {
+    text-align: justify;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+.btn {
+    line-height: 2;
+    font-size: 15x;
+    border: 1px solid black;
+    border-radius: 5px;
+    font-weight: bold;
+    color: black;
+    padding: 5px;
+    gap:5px;
+}
+.btn-fb{
+    background-color: #5443ee;
+}
+.btn-ig{
+    background-color: pink  ;    
+}
+.btn-fb:hover{
+    background-color: #918ad9;
+}
+.btn-ig:hover {
+    background-color: rgb(243, 214, 219);
+}
+.soc-med-btn {
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}

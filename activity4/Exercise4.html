@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form | Exercise 4</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css">
+</head>
+<body class="bg-light">
+    <main class="container py-4 py-sm-5">
+        <div class="row justify-content-center">
+            <div class="col-12 col-md-9 col-lg-7 col-xl-6">
+                <div class="bg-white border rounded-3 p-4 p-sm-5">
+        <header>
+            <h1 class="h2 mb-3">Student Registration Form</h1>
+            <p class="text-body-secondary mb-0">Join our school club. Tell us a little about yourself to get started.</p>
+        </header>
+
+        <p class="small text-body-secondary my-4">Fields marked with an asterisk (*) are required.</p>
+
+        <form action="Exercise4.html" method="get" aria-describedby="practice-note">
+            <!-- Fields intentionally omit name attributes so practice entries stay out of the URL. -->
+            <div class="mb-4">
+                <label class="form-label fw-semibold" for="student-name">Full name <span aria-hidden="true">*</span></label>
+                <input class="form-control form-control-lg" type="text" id="student-name" autocomplete="name" required placeholder="Ex: Juarez Gwapo">
+            </div>
+
+            <div class="mb-4">
+                <label class="form-label fw-semibold" for="student-email">Email address <span aria-hidden="true">*</span></label>
+                <input class="form-control form-control-lg" type="email" id="student-email" autocomplete="email" required placeholder="emailsagwapo@gmail.com">
+            </div>
+
+            <div class="mb-4">
+                <label class="form-label fw-semibold" for="student-course">Course <span aria-hidden="true">*</span></label>
+                <select class="form-select form-select-lg" id="student-course" required>
+                    <option value="" disabled selected>Select your course</option>
+                    <option value="information-technology">BS Information Technology</option>
+                    <option value="computer-science">BS Computer Science</option>
+                    <option value="business-administration">BS Business Administration</option>
+                    <option value="education">Bachelor of Education</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+
+            <div class="mb-4">
+                <label class="form-label fw-semibold" for="joining-reason">Why would you like to join? <span class="text-body-secondary fw-normal">(optional)</span></label>
+                <p class="form-text mt-0 mb-2" id="reason-hint">Share your interests or what you hope to learn.</p>
+                <textarea class="form-control" id="joining-reason" rows="4" aria-describedby="reason-hint"></textarea>
+            </div>
+
+            <button class="btn btn-primary btn-lg w-100" type="submit">Submit registration</button>
+            <p class="small text-body-secondary mt-3 mb-0" id="practice-note">This is a practice form. Submitting reloads this page; it does not create an account.</p>
+        </form>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
